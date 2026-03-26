@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AutoTaller Pro v2
 
 Sistema completo de gestión de taller mecánico con 3 roles diferenciados.
@@ -67,3 +68,6 @@ Motor y Transmisión, Frenos y Suspensión, Electrónica Automotriz, Aire Acondi
 | Stripe | Pagos con tarjeta | 2.9% + $0.30/transacción |
 | Twilio | WhatsApp / SMS | ~$0.005/msg |
 | Gmail SMTP | Email | Gratuito |
+=======
+# tallerapp2
+>>>>>>> 4c6fb18514c9691b6cedb7a6847279b79e7ac70b
